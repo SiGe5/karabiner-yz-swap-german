@@ -1,6 +1,6 @@
-# Swap Y and Z only for German input (Karabiner-Elements)
+# Swap Y and Z only for German input (Karabiner-Elements, macOS)
 
-On a German keyboard, Y and Z are swapped compared with Japanese/English keyboards. This Karabiner-Elements rule swaps Y and Z only while the input language is German, so Japanese/English input stays unchanged on the same physical keyboard.
+On a German keyboard, Y and Z are swapped compared with Japanese/English keyboards. This macOS Karabiner-Elements rule swaps Y and Z only while the input language is German, so Japanese/English input stays unchanged on the same physical keyboard.
 
 ## How to use
 1. Open Karabiner-Elements.
@@ -12,7 +12,7 @@ Alternatively, place `yz-swap-german.json` in `~/.config/karabiner/assets/comple
 
 ---
 
-# ドイツ語入力のときだけYとZを入れ替え (Karabiner-Elements)
+# ドイツ語入力のときだけYとZを入れ替え (Karabiner-Elements、Mac用)
 
 ドイツ語キーボードは、日本語や英語のキーボードとYとZの位置が逆です。このルールは、入力言語がドイツ語のときだけYとZを入れ替えます。同じ物理キーボードで、日本語入力のときはそのままです。
 
