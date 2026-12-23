@@ -1,48 +1,43 @@
 {
-  "title": "Swap Y and Z only for German input",
-  "rules": [
+  "description": "German input only: swap Y and Z",
+  "manipulators": [
     {
-      "description": "German input only: swap Y and Z",
-      "manipulators": [
+      "type": "basic",
+      "from": {
+        "key_code": "y"
+      },
+      "to": [
         {
-          "type": "basic",
-          "from": {
-            "key_code": "y"
-          },
-          "to": [
+          "key_code": "z"
+        }
+      ],
+      "conditions": [
+        {
+          "type": "input_source_if",
+          "input_sources": [
             {
-              "key_code": "z"
-            }
-          ],
-          "conditions": [
-            {
-              "type": "input_source_if",
-              "input_sources": [
-                {
-                  "language": "de"
-                }
-              ]
+              "language": "de"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "type": "basic",
+      "from": {
+        "key_code": "z"
+      },
+      "to": [
         {
-          "type": "basic",
-          "from": {
-            "key_code": "z"
-          },
-          "to": [
+          "key_code": "y"
+        }
+      ],
+      "conditions": [
+        {
+          "type": "input_source_if",
+          "input_sources": [
             {
-              "key_code": "y"
-            }
-          ],
-          "conditions": [
-            {
-              "type": "input_source_if",
-              "input_sources": [
-                {
-                  "language": "de"
-                }
-              ]
+              "language": "de"
             }
           ]
         }
